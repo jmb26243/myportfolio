@@ -1191,3 +1191,107 @@ a {
     }
 }
 
+
+/* =================================
+   FEATURED PROJECT HERO
+================================= */
+
+.featured-hero {
+    padding: 85px 0;
+    background:
+        radial-gradient(circle at 85% 35%, #1c3765 0%, transparent 38%),
+        var(--background);
+}
+
+.featured-hero .eyebrow {
+    margin-bottom: 22px;
+}
+
+.featured-hero h1 {
+    font-size: clamp(2.8rem, 5vw, 4.8rem);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -2px;
+    margin-bottom: 25px;
+}
+
+.featured-hero h1 span {
+    display: block;
+    color: #60a5fa;
+}
+
+.featured-description {
+    color: var(--muted);
+    font-size: 1.1rem;
+    line-height: 1.8;
+    max-width: 600px;
+    margin-bottom: 30px;
+}
+
+.featured-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.featured-tags span {
+    background: #202a3b;
+    border: 1px solid #34415a;
+    color: #c6d4eb;
+    padding: 7px 13px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+}
+
+.featured-image {
+    background: var(--surface);
+    border: 1px solid #34415a;
+    border-radius: 14px;
+    padding: 12px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+}
+
+.featured-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+    .featured-hero {
+        padding: 60px 0;
+    }
+
+    .featured-hero h1 {
+        letter-spacing: -1px;
+    }
+}
+
+/* Make AI Prompt Lab carousel arrows more visible */
+#promptLabCarousel .carousel-control-prev,
+#promptLabCarousel .carousel-control-next {
+    width: 12%;
+    opacity: 1;
+}
+
+#promptLabCarousel .carousel-control-prev-icon,
+#promptLabCarousel .carousel-control-next-icon {
+    background-color: rgba(15, 23, 42, 0.85);
+    border: 1px solid #60a5fa;
+    border-radius: 50%;
+    padding: 18px;
+    background-size: 55%;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.4);
+}
+
+#promptLabCarousel .carousel-control-prev:hover,
+#promptLabCarousel .carousel-control-next:hover {
+    opacity: 1;
+}
+
+#promptLabCarousel .carousel-control-prev-icon:hover,
+#promptLabCarousel .carousel-control-next-icon:hover {
+    background-color: #2563eb;
+}
