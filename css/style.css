@@ -232,6 +232,12 @@ a {
     background: linear-gradient(135deg, #312e81, #6366f1);
 }
 
+.wildlife-visual {
+    background: linear-gradient(135deg, #174b3a, #438447 55%, #b4a65c);
+    color: #fff8df;
+    font-size: clamp(1.05rem, 2vw, 1.5rem);
+}
+
 .career-visual {
     background: linear-gradient(135deg, #164e63, #0891b2);
 }
@@ -1259,6 +1265,68 @@ a {
     border-radius: 8px;
 }
 
+.wildlife-featured-image {
+    overflow: hidden;
+    padding: 12px;
+}
+
+.preview-label,
+.comparison-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    color: #a9bbd6;
+    font-size: .72rem;
+    font-weight: 700;
+    letter-spacing: .09em;
+    padding: 4px 4px 11px;
+}
+
+.preview-label span:first-child {
+    color: #86efac;
+}
+
+.wildlife-featured-image iframe,
+.wildlife-preview-frame iframe {
+    display: block;
+    width: 100%;
+    height: 440px;
+    border: 0;
+    border-radius: 8px;
+    background: #fff;
+}
+
+.preview-caption {
+    padding: 12px 4px 2px;
+    color: var(--muted);
+    font-size: .86rem;
+}
+
+.preview-caption a,
+.comparison-heading a {
+    color: #93c5fd;
+}
+
+.wildlife-comparison {
+    margin-top: 2rem;
+}
+
+.comparison-heading {
+    padding: 0 0 10px;
+}
+
+.wildlife-preview-frame {
+    padding: 10px;
+    border: 1px solid #34415a;
+    border-radius: 12px;
+    background: var(--surface);
+}
+
+.wildlife-preview-frame iframe {
+    height: 370px;
+}
+
 @media (max-width: 768px) {
     .featured-hero {
         padding: 60px 0;
@@ -1267,31 +1335,4 @@ a {
     .featured-hero h1 {
         letter-spacing: -1px;
     }
-}
-
-/* Make AI Prompt Lab carousel arrows more visible */
-#promptLabCarousel .carousel-control-prev,
-#promptLabCarousel .carousel-control-next {
-    width: 12%;
-    opacity: 1;
-}
-
-#promptLabCarousel .carousel-control-prev-icon,
-#promptLabCarousel .carousel-control-next-icon {
-    background-color: rgba(15, 23, 42, 0.85);
-    border: 1px solid #60a5fa;
-    border-radius: 50%;
-    padding: 18px;
-    background-size: 55%;
-    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.4);
-}
-
-#promptLabCarousel .carousel-control-prev:hover,
-#promptLabCarousel .carousel-control-next:hover {
-    opacity: 1;
-}
-
-#promptLabCarousel .carousel-control-prev-icon:hover,
-#promptLabCarousel .carousel-control-next-icon:hover {
-    background-color: #2563eb;
 }
