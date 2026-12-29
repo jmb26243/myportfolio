@@ -1265,6 +1265,125 @@ a {
     border-radius: 8px;
 }
 
+.trava-title {
+    font-size: clamp(2.2rem, 3.8vw, 3.65rem) !important;
+    line-height: 1.12 !important;
+    letter-spacing: -1.6px !important;
+}
+
+.trava-title span {
+    margin-top: .12em;
+}
+
+.trava-featured-image {
+    min-height: 420px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background:
+        radial-gradient(circle at 50% 54%, rgba(238, 174, 79, .2), transparent 42%),
+        var(--surface);
+}
+
+.trava-logo-link {
+    display: flex;
+    flex: 1;
+    min-height: 310px;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 16px;
+    padding: 24px;
+    color: #f2bd6c;
+    text-align: center;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.trava-logo-link img {
+    width: min(250px, 65%);
+    height: auto;
+    border-radius: 24px;
+    box-shadow: 0 18px 55px rgba(0, 0, 0, .32);
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.trava-logo-link:hover img,
+.trava-logo-link:focus-visible img {
+    transform: translateY(-4px) scale(1.025);
+    box-shadow: 0 22px 62px rgba(0, 0, 0, .42);
+}
+
+.trava-logo-link:focus-visible,
+.trava-case-logo:focus-visible,
+.project-logo-link:focus-visible {
+    outline: 3px solid #f2bd6c;
+    outline-offset: 5px;
+    border-radius: 8px;
+}
+
+.featured-carousel-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: 28px;
+}
+
+.featured-carousel-controls .btn {
+    border-color: #51627c;
+    color: #dce8f7;
+}
+
+.featured-carousel-controls .btn:hover {
+    background: #202a3b;
+    border-color: #60a5fa;
+}
+
+.featured-carousel-hint {
+    color: var(--muted);
+    font-size: .88rem;
+}
+
+.project-logo-link {
+    min-height: 190px;
+    margin: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #22344a, #334d69);
+}
+
+.project-logo-link img {
+    width: 145px;
+    height: auto;
+    border-radius: 16px;
+}
+
+.trava-case-logo {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    color: #93c5fd;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.trava-case-logo img {
+    width: min(280px, 80%);
+    height: auto;
+    border-radius: 24px;
+    box-shadow: 0 18px 50px rgba(0, 0, 0, .24);
+    transition: transform .2s ease;
+}
+
+.trava-case-logo:hover img {
+    transform: translateY(-4px);
+}
+
 .wildlife-featured-image {
     overflow: hidden;
     padding: 12px;
@@ -1334,5 +1453,29 @@ a {
 
     .featured-hero h1 {
         letter-spacing: -1px;
+    }
+
+    .trava-title {
+        font-size: clamp(2rem, 9vw, 3rem) !important;
+        letter-spacing: -1px !important;
+    }
+
+    .trava-featured-image {
+        min-height: 350px;
+    }
+
+    .trava-logo-link {
+        min-height: 250px;
+    }
+
+    .featured-carousel-controls {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .featured-carousel-hint {
+        order: -1;
+        width: 100%;
+        text-align: center;
     }
 }
