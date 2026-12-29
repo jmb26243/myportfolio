@@ -9,3 +9,12 @@ if (featuredProjectCarousel && featuredProjectHint) {
         featuredProjectHint.textContent = `Featured projects · ${event.to + 1} of 2`;
     });
 }
+
+const travaShowcaseCarousel = document.getElementById('travaShowcaseCarousel');
+const travaScreenshotCount = document.querySelector('.trava-screenshot-count');
+
+if (travaShowcaseCarousel && travaScreenshotCount) {
+    travaShowcaseCarousel.addEventListener('slid.bs.carousel', (event) => {
+        travaScreenshotCount.textContent = `Screen ${event.to + 1} of 8`;
+    });
+}
